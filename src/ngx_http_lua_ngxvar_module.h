@@ -6,7 +6,7 @@
 #include <ngx_http_lua_api.h>
 
 
-extern ngx_module_t  ngx_http_lua_var_module;
+extern ngx_module_t  ngx_http_lua_ngxvar_module;
 
 
 #endif /* _NGX_HTTP_LUA_VAR_H_INCLUDED_ */

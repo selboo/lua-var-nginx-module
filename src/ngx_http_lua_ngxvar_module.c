@@ -1,10 +1,10 @@
 #include <ngx_config.h>
 #include <ngx_core.h>
 #include <ngx_http.h>
-#include <ngx_http_lua_var_module.h>
+#include <ngx_http_lua_ngxvar_module.h>
 
 
-static ngx_http_module_t ngx_http_lua_var_module_ctx = {
+static ngx_http_module_t ngx_http_lua_ngxvar_module_ctx = {
     NULL,                                    /* preconfiguration */
     NULL,                                    /* postconfiguration */
 
@@ -19,9 +19,9 @@ static ngx_http_module_t ngx_http_lua_var_module_ctx = {
 };
 
 
-ngx_module_t ngx_http_lua_var_module = {
+ngx_module_t ngx_http_lua_ngxvar_module = {
     NGX_MODULE_V1,
-    &ngx_http_lua_var_module_ctx,        /* module context */
+    &ngx_http_lua_ngxvar_module_ctx,        /* module context */
     NULL,                                /*  module directives */
     NGX_HTTP_MODULE,                     /* module type */
     NULL,                                /* init master */
